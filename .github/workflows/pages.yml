@@ -4,10 +4,11 @@ name: Deploy GitHub Pages
 # Must be a push event: the github-pages environment only accepts deployments from the main branch, and
 # pull_request_target runs get deployed under the PR's head ref (develop), which the environment rejects.
 on:
-  push:
+  pull_request:
     branches: [main]
-    paths: [docs/**, .github/workflows/pages.yml]
-  workflow_dispatch:
+    paths:
+      - 'docs/**'
+      - '.github/workflows/pages.yml'
 
 permissions:
   contents: read
