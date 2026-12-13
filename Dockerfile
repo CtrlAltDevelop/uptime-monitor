@@ -1,6 +1,6 @@
-FROM python:3.15-slim-bookworm
+FROM python:3.15.3-slim-bookworm
 
-COPY --from=ghcr.io/astral-sh/uv:0.12.23 /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /usr/local/bin/uv
 
 ENV PYTHONUNBUFFERED=1 \
     UV_COMPILE_BYTECODE=1 \
