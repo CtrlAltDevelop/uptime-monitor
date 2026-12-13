@@ -1,4 +1,4 @@
-FROM python:3.15.3-slim-bookworm
+FROM python:3.15.3-slim-trixie
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /usr/local/bin/uv
 
