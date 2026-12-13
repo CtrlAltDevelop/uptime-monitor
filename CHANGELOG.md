@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+
+- Django 6.1 (was 5.2); dependencies and uv upgraded.
+- Minimum Python is 3.12 again; Docker, CI and `.python-version` use 3.15.3.
+
 ## [1.0.2] - 2026-12-08
 
 ### Changed
