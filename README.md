@@ -3,8 +3,8 @@
 [![CI](https://github.com/CtrlAltDevelop/uptime-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/CtrlAltDevelop/uptime-monitor/actions/workflows/ci.yml)
 [![Deploy GitHub Pages](https://github.com/CtrlAltDevelop/uptime-monitor/actions/workflows/pages.yml/badge.svg)](https://github.com/CtrlAltDevelop/uptime-monitor/actions/workflows/pages.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-%E2%89%A53.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-5.x-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Python](https://img.shields.io/badge/Python-%E2%89%A53.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Django](https://img.shields.io/badge/Django-6.x-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![Django Ninja](https://img.shields.io/badge/Django%20Ninja-1.x-00B8A9)](https://django-ninja.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
@@ -86,7 +86,7 @@ Run `make help` to list every shortcut.
 
 ### Locally with uv
 
-Requires [uv](https://docs.astral.sh/uv/) (it installs Python for you) and Python 3.10+.
+Requires [uv](https://docs.astral.sh/uv/) (it installs Python for you) and Python 3.12+.
 
 ```bash
 git clone <your-fork-url> uptime-monitor && cd uptime-monitor
