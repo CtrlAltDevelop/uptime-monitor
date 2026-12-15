@@ -8,7 +8,7 @@
 [![Django Ninja](https://img.shields.io/badge/Django%20Ninja-1.x-00B8A9)](https://django-ninja.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://ctrlaltdevelop.github.io/uptime-monitor/)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://ctrlaltdev.me/uptime-monitor/)
 [![Last commit](https://img.shields.io/github/last-commit/CtrlAltDevelop/uptime-monitor)](https://github.com/CtrlAltDevelop/uptime-monitor/commits)
 
 A small, self-hosted uptime monitor built with **Django**, **Django Ninja** and the **Unfold** admin.
@@ -16,7 +16,7 @@ Define services in the admin, choose how each one is health-checked, and a backg
 results. A public, TV-friendly status page shows only what matters: **is it up, and for how long**. No hosts,
 ports or error messages are ever exposed.
 
-**[Live demo and project page](https://ctrlaltdevelop.github.io/uptime-monitor/)** (static snapshot, rebuilt with `make demo-site`)
+**[Live demo and project page](https://ctrlaltdev.me/uptime-monitor/)** (static snapshot, rebuilt with `make demo-site`)
 
 ![Public status page](docs/screenshots/public-dashboard.png)
 
